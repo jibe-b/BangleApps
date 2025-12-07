@@ -1,13 +1,13 @@
 {
-  "id": "hrm",
-  "name": "Heart Rate Monitor",
+  "id": "hrmbis",
+  "name": "Heart Rate Monitor bis",
   "version": "0.13",
   "description": "Measure your heart rate and see live sensor data",
   "icon": "heartrate.png",
   "tags": "health",
   "supports": ["BANGLEJS","BANGLEJS2"],
   "storage": [
-    {"name":"hrm.app.js","url":"heartrate.js"},
+    {"name":"hrmbis.app.js","url":"heartratebis.js"},
     {"name":"hrm.img","url":"heartrate-icon.js","evaluate":true}
   ]
 }
