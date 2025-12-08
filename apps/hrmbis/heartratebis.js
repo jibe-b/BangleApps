@@ -1,3 +1,5 @@
+# webhook macrodroid: https://trigger.macrodroid.com/369536eb-701d-43c7-ba63-b31106eca988/banglesjs-hr-to-macrodroid
+
 if (process.env.HWVERSION == 1) {
   Bangle.setLCDPower(1);
   Bangle.setLCDTimeout(0);
@@ -42,7 +44,7 @@ function updateHrm(){
 
   g.setFontAlign(0,0);
   var str = hrmInfo.bpm || "--";
-  g.setFontVector(40).setColor(hrmInfo.confidence > 50 ? g.theme.fg : "#888").drawString(str,px,45);
+  g.setFontVector(80).setColor(hrmInfo.confidence > 50 ? g.theme.fg : "#888").drawString(str,px,g.getHeight()/2);
   px += g.stringWidth(str)/2;
   g.setFont("6x8").setColor(g.theme.fg);
   g.drawString(/*LANG*/"BPM",px+15,45);
@@ -74,11 +76,6 @@ Bangle.on('HRM-raw', function(v) {
   if (rawMax < v.raw) {
     rawMax = v.raw;
   }
-  let y = E.clip(btm-(8+v.filt/3000),btm-24,btm);
-  g.setColor(1,0,0).fillRect(hrmOffset,btm, hrmOffset, y);
-  y = E.clip(btm - (v.raw/scale*84),84,btm);
-  g.setColor(g.theme.fg).drawLine(lastHrmPt[0],lastHrmPt[1],hrmOffset, y);
-  lastHrmPt = [hrmOffset, y];
   if (counter !==undefined) {
     counter = undefined;
     g.clearRect(0,24,g.getWidth(),g.getHeight());
