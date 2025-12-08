@@ -1,7 +1,7 @@
 {
   "id": "hrmbis",
   "name": "Heart Rate Monitor bis",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "description": "Measure your heart rate and see live sensor data",
   "icon": "heartrate.png",
   "tags": "health",

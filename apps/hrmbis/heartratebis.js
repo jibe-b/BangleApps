@@ -43,7 +43,7 @@ function updateHrm(){
   updateScale();
 
   g.setFontAlign(0,0);
-  var str = hrmInfo.bpm || "--";
+  var str = hrmInfo.bpm || "";
   g.setFontVector(80).setColor(hrmInfo.confidence > 50 ? g.theme.fg : "#888").drawString(str,px,g.getHeight()/2);
   px += g.stringWidth(str)/2;
   g.setFont("6x8").setColor(g.theme.fg);
