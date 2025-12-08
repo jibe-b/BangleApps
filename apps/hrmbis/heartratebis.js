@@ -47,13 +47,13 @@ function updateHrm(){
   g.setFontVector(80).setColor(hrmInfo.confidence > 50 ? g.theme.fg : "#888").drawString(str,px,g.getHeight()/2);
   px += g.stringWidth(str)/2;
   g.setFont("6x8").setColor(g.theme.fg);
-  g.drawString(/*LANG*/"BPM",px+15,g.getHeight()/2);
+  //g.drawString(/*LANG*/"BPM",px+15,g.getHeight()/2);
 }
 
 function updateScale(){
-    g.setFontAlign(-1,-1);
-    g.clearRect(0,0,g.getWidth(),g.getHeight());
-    g.setFont("6x8").drawString(scale, 2, 70);
+   // g.setFontAlign(-1,-1);
+ //   g.clearRect(0,0,g.getWidth(),g.getHeight());
+//    g.setFont("6x8").drawString(scale, 2, 70);
 }
 
 var rawMax = 0;
