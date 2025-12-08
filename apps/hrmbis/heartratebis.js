@@ -87,7 +87,7 @@ Bangle.on('HRM-raw', function(v) {
 var counter = 5;
 function countDown() {
   if (counter) {
-    g.drawString(counter--,g.getWidth()/2,g.getHeight()/2, true);
+    //g.drawString(counter--,g.getWidth()/2,g.getHeight()/2, true);
     setTimeout(countDown, 1000);
   }
 }
