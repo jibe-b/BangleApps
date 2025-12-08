@@ -1,4 +1,4 @@
-# webhook macrodroid: https://trigger.macrodroid.com/369536eb-701d-43c7-ba63-b31106eca988/banglesjs-hr-to-macrodroid
+/* webhook macrodroid: https://trigger.macrodroid.com/369536eb-701d-43c7-ba63-b31106eca988/banglesjs-hr-to-macrodroid */
 
 if (process.env.HWVERSION == 1) {
   Bangle.setLCDPower(1);
