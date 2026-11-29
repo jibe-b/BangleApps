@@ -1,0 +1,15 @@
+{
+  "id": "postlog",
+  "name": "Posture sensor log",
+  "shortName": "Postlog",
+  "version": "0.01",
+  "description": "Background logger: every 10 s, a CSV summary of accelerometer, steps, barometer and HR, sent every minute to Gadgetbridge as an Android intent for a companion app.",
+  "icon": "app.png",
+  "type": "bootloader",
+  "tags": "tool,health,outdoors",
+  "supports": ["BANGLEJS2"],
+  "readme": "README.md",
+  "storage": [
+    {"name": "postlog.boot.js", "url": "boot.js"}
+  ]
+}
